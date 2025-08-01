@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>중년층 비전 질문 탐험카드</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/shadcn-theme.css">
+</head>
+<body class="card-page">
+  <div class="container card-page">
+    <header>
+      <h1>비전질문카드-중년층</h1>
+    </header>
+    
+    <main>
+      <section class="category-selector">
+        <h2>카테고리 선택</h2>
+        <div class="category-buttons">
+          <button class="category-button yellow active" data-category="자기 발견">자기 발견</button>
+          <button class="category-button red" data-category="소명 탐구">소명 탐구</button>
+          <button class="category-button blue" data-category="관계 형성">관계 형성</button>
+          <button class="category-button green" data-category="은사 탐색">은사 탐색</button>
+          <button class="category-button purple" data-category="미래 계획">미래 계획</button>
+          <button class="category-button white" data-category="영적 완성">영적 완성</button>
+        </div>
+      </section>
+      
+      <section class="card-display">
+        <div class="card middleage-card yellow-card" id="question-card">
+          <div class="card-info">
+            <span class="card-category" id="category-label">자기 발견</span>
+            <span class="card-number" id="card-count">1/10</span>
+          </div>
+          <div class="card-content">
+            <p class="question" id="question-text">현재는<br>어떤<br>상태인가요?</p>
+          </div>
+        </div>
+        
+        <div class="card-controls">
+          <button class="control-button prev" id="prev-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button class="control-button shuffle" id="shuffle-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></svg>
+          </button>
+          <button class="control-button next" id="next-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </section>
+      
+      <section class="instructions">
+        <p>화면을 좌우로 스와이프하거나 아래 버튼을 사용하여 다음 질문으로 이동할 수 있습니다.</p>
+      </section>
+    </main>
+    
+    <footer>
+      <p>© 2025 비전 질문 탐험카드</p>
+    </footer>
+    
+    <!-- 하단 메뉴바 -->
+    <nav class="bottom-menu">
+      <button class="menu-item" id="home-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        <span>홈</span>
+      </button>
+      <button class="menu-item active" id="category-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+        <span>카테고리</span>
+      </button>
+      <button class="menu-item" id="shuffle-menu-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></svg>
+        <span>셔플</span>
+      </button>
+      <button class="menu-item" id="info-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+        <span>정보</span>
+      </button>
+    </nav>
+    
+    <!-- 카테고리 모달 -->
+    <div class="category-modal" id="category-modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3>카테고리 선택</h3>
+          <button class="close-modal" id="close-modal">×</button>
+        </div>
+        <div class="modal-categories">
+          <button class="modal-category yellow" data-category="자기 발견">자기 발견</button>
+          <button class="modal-category red" data-category="소명 탐구">소명 탐구</button>
+          <button class="modal-category blue" data-category="관계 형성">관계 형성</button>
+          <button class="modal-category green" data-category="은사 탐색">은사 탐색</button>
+          <button class="modal-category purple" data-category="미래 계획">미래 계획</button>
+          <button class="modal-category white" data-category="영적 완성">영적 완성</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="../js/card-interaction.js"></script>
+  <script>
+    // 페이지 로드 시 JSON 데이터 가져오기
+    document.addEventListener('DOMContentLoaded', function() {
+      fetch('../data/middleage.json')
+        .then(response => response.json())
+        .then(data => {
+          // 카드 초기화 및 이벤트 리스너 설정
+          initializeCards(data);
+        })
+        .catch(error => console.error('Error loading questions:', error));
+    });
+  </script>
+</body>
+</html>
